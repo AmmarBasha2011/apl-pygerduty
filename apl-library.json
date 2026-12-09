@@ -1,20 +1,20 @@
 {
-  "name": "pygerduty",
-  "package": "pygerduty",
-  "version": "1.0.0",
-  "title": "مكتبة pygerduty — مكتبة pygerduty للغة APL للغة APL",
-  "description": "مكتبة pygerduty للغة APL. كلمات عربية للغة APL تلف حزمة pygerduty.",
-  "entry": "pygerduty_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pygerduty"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pygerduty"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pygerduty"
+ "name": "pygerduty",
+ "package": "pygerduty",
+ "version": "1.0.0",
+ "title": "مكتبة pygerduty للغة APL",
+ "description": "مكتبة pygerduty للغة APL. كلمات عربية للغة APL تلف حزمة pygerduty.",
+ "entry": "pygerduty_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pygerduty"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pygerduty"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pygerduty"
 }
