@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pygerduty للغة APL
 
 مكتبة pygerduty للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pygerduty`.
